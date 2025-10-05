@@ -1,0 +1,32 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Gestionar Alumnos</title><link rel="stylesheet" href="../css/styles.css"></head><body>
+<div class="navbar"><div class="school-info"><img src="../img/escudo-eest5.png" class="logo-navbar">Escuela de Educación Técnica N°5 - “General Manuel N. Savio”</div>
+<div class="user-section"><span class="user-info"></span><button id="logoutBtn">Cerrar sesión</button></div></div>
+<div class="container card">
+  <h2>Gestionar Alumnos</h2>
+  <form id="formAlumno">
+    <label>Nombre</label><input id="nombre" required>
+    <label>Apellido</label><input id="apellido" required>
+    <label>DNI</label><input id="dni" pattern="[0-9]{8}" required>
+    <label>Curso (ej: 3º)</label><input id="curso" required>
+    <label>División (ej: A)</label><input id="division" required>
+    <label>Email</label><input id="email" type="email" required>
+    <label>Teléfono</label><input id="telefono" required>
+    <button type="submit" class="btn">Agregar Alumno</button>
+  </form>
+  <h3>Lista</h3>
+  <table class="table" id="tablaAlumnos"><thead><tr><th>Nombre</th><th>Apellido</th><th>DNI</th><th>Curso</th><th>Email</th><th>Tel</th><th>Acciones</th></tr></thead><tbody></tbody></table>
+</div>
+<script src="../js/navbar.js"></script>
+<script>
+/* minimal gestionar logic */
+document.addEventListener('DOMContentLoaded',()=>{
+  let alumnos = JSON.parse(localStorage.getItem('alumnos')) || [];
+  const tbody = document.querySelector('#tablaAlumnos tbody');
+  const form = document.getElementById('formAlumno');
+  function render(){ tbody.innerHTML=''; if(alumnos.length==0){ tbody.innerHTML='<tr><td colspan=7 style="text-align:center">No hay alumnos</td></tr>'; return;} alumnos.forEach((a,i)=>{ tbody.innerHTML+=`<tr><td>${a.nombre}</td><td>${a.apellido}</td><td>${a.dni}</td><td>${a.curso} ${a.division}</td><td>${a.email}</td><td>${a.telefono}</td><td><button class="btn secondary" onclick="eliminar(${i})">Eliminar</button></td></tr>` }) }
+  window.eliminar = function(i){ if(confirm('Eliminar?')){ alumnos.splice(i,1); localStorage.setItem('alumnos',JSON.stringify(alumnos)); render(); } }
+  form.addEventListener('submit',(e)=>{ e.preventDefault(); const nuevo={ id:Date.now(), nombre:document.getElementById('nombre').value.trim(), apellido:document.getElementById('apellido').value.trim(), dni:document.getElementById('dni').value.trim(), curso:document.getElementById('curso').value.trim(), division:document.getElementById('division').value.trim(), email:document.getElementById('email').value.trim(), telefono:document.getElementById('telefono').value.trim() }; if(alumnos.some(x=>x.dni==nuevo.dni)){ alert('DNI duplicado'); return;} alumnos.push(nuevo); localStorage.setItem('alumnos',JSON.stringify(alumnos)); form.reset(); render(); });
+  render();
+});
+</script>
+</body></html>

@@ -1,0 +1,23 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Estadísticas</title><link rel="stylesheet" href="../css/styles.css"></head><body>
+<div class="navbar"><div class="school-info"><img src="../img/escudo-eest5.png" class="logo-navbar">Escuela de Educación Técnica N°5 - “General Manuel N. Savio”</div>
+<div class="user-section"><span class="user-info" id="rolUsuario"></span><button id="logoutBtn">Cerrar sesión</button></div></div>
+<div class="container card">
+  <h2>Estadísticas y Reportes</h2>
+  <label>Filtrar por curso</label>
+  <select id="filtroCurso"><option value="">Todos los cursos</option></select>
+  <canvas id="graficoActas" width="600" height="260" style="border:1px solid #eee;margin-top:12px"></canvas>
+  <div class="resumen" style="margin-top:12px">
+    <p>Total actas: <span id="total">0</span></p>
+    <p>Convivencias: <span id="convivencia">0</span></p>
+    <p>Amonestaciones: <span id="amonestacion">0</span></p>
+    <p>Sanciones: <span id="sancion">0</span></p>
+  </div>
+  <div style="margin-top:10px">
+    <button id="btnExportar" class="btn">Exportar estadísticas</button>
+    <button id="btnReporte" class="btn secondary">Generar reporte de curso</button>
+  </div>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="../js/navbar.js"></script>
+<script src="../js/estadisticas.js"></script>
+</body></html>

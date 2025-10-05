@@ -1,0 +1,34 @@
+{
+  "alumnos": [
+    {
+      "id": 1,
+      "nombre": "Juan",
+      "apellido": "Pérez",
+      "dni": "40123456",
+      "curso": "3º",
+      "division": "A",
+      "email": "juan.perez@email.com",
+      "telefono": "221-4567890"
+    },
+    {
+      "id": 2,
+      "nombre": "María",
+      "apellido": "Gómez",
+      "dni": "41123457",
+      "curso": "3º",
+      "division": "A",
+      "email": "maria.gomez@email.com",
+      "telefono": "221-4567891"
+    },
+    {
+      "id": 3,
+      "nombre": "Lucas",
+      "apellido": "Fernández",
+      "dni": "42123458",
+      "curso": "4º",
+      "division": "B",
+      "email": "lucas.fernandez@email.com",
+      "telefono": "221-4567892"
+    }
+  ]
+}

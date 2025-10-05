@@ -1,0 +1,21 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Historial</title><link rel="stylesheet" href="../css/styles.css"></head><body>
+<div class="navbar"><div class="school-info"><img src="../img/escudo-eest5.png" class="logo-navbar">Escuela de Educación Técnica N°5 - “General Manuel N. Savio”</div>
+<div class="user-section"><span class="user-info" id="rolUsuario"></span><button id="logoutBtn">Cerrar sesión</button></div></div>
+<div class="container card">
+  <h2>Historial de Actas</h2>
+  <div class="input-inline">
+    <input id="buscarNombre" placeholder="Nombre">
+    <input id="buscarApellido" placeholder="Apellido">
+    <input id="buscarCurso" placeholder="Curso">
+    <input type="date" id="fechaDesde">
+    <input type="date" id="fechaHasta">
+    <select id="tipoActa"><option value="">-- Tipo --</option><option value="Convivencia">Convivencia</option><option value="Amonestacion">Amonestación</option><option value="Sancion">Sanción</option></select>
+    <button id="btnBuscar" class="btn">Buscar</button>
+    <button id="btnReset" class="btn secondary">Limpiar</button>
+  </div>
+  <table class="table" id="tablaHistorial"><thead><tr><th>Curso</th><th>DNI</th><th>Apellido</th><th>Nombre</th><th>Tipo</th><th>Fecha</th></tr></thead><tbody></tbody></table>
+  <div class="paginacion"><button id="prev" class="btn secondary">⬅ Anterior</button><span id="paginaInfo"></span><button id="next" class="btn secondary">Siguiente ➡</button></div>
+</div>
+<script src="../js/navbar.js"></script>
+<script src="../js/historial.js"></script>
+</body></html>

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Registro</title><link rel="stylesheet" href="../css/styles.css"></head>
+<body>
+<div class="container">
+  <div class="card" style="max-width:520px;margin:30px auto">
+    <img src="../img/escudo-eest5.png" alt="Escudo" style="height:56px;display:block;margin:0 auto 8px">
+    <h2 style="text-align:center">Registro de Usuario</h2>
+    <form id="registerForm" autocomplete="off">
+      <label>Nombre completo</label>
+      <input id="nombreCompleto" name="nombreCompleto" required style="width:100%;padding:10px;border-radius:8px;margin-bottom:8px">
+      <label>Usuario</label>
+      <input id="usuario" name="usuario" required style="width:100%;padding:10px;border-radius:8px;margin-bottom:8px">
+      <label>Contraseña</label>
+      <input id="password" name="password" type="password" required style="width:100%;padding:10px;border-radius:8px;margin-bottom:8px">
+      <label>Repetir contraseña</label>
+      <input id="password2" name="password2" type="password" required style="width:100%;padding:10px;border-radius:8px;margin-bottom:8px">
+      <label>Rol</label>
+      <select id="rol" name="rol" required style="width:100%;padding:10px;border-radius:8px;margin-bottom:12px">
+        <option value="" disabled selected>Seleccione un rol</option>
+        <option value="profesor">Profesor</option>
+        <option value="directivo">Directivo</option>
+      </select>
+      <button type="submit" class="btn">Registrarse</button>
+    </form>
+    <p id="mensaje" class="message"></p>
+    <p style="text-align:center;margin-top:8px"><a href="index.html">Volver al inicio</a></p>
+  </div>
+</div>
+<script src="../js/register.js"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Agregar Actas</title><link rel="stylesheet" href="../css/styles.css"></head><body>
+<div class="navbar"><div class="school-info"><img src="../img/escudo-eest5.png" class="logo-navbar">Escuela de Educación Técnica N°5 - “General Manuel N. Savio”</div>
+<div class="user-section"><span class="user-info"></span><button id="logoutBtn">Cerrar sesión</button></div></div>
+<div class="container card">
+  <h2>Agregar Acta</h2>
+  <form id="formActa">
+    <label>Tipo</label>
+    <select id="tipo" required><option value="">Seleccione</option><option value="Convivencia">Convivencia</option><option value="Amonestacion">Amonestación</option><option value="Sancion">Sanción</option></select>
+    <label>Alumno</label>
+    <select id="alumno" required></select>
+    <label>Fecha</label>
+    <input type="date" id="fecha" required>
+    <label>Descripción</label>
+    <textarea id="descripcion" placeholder="Detalle..." rows="6" style="width:100%;padding:10px;border-radius:8px"></textarea>
+    <label>Foto (opcional)</label>
+    <input type="file" id="foto" accept="image/*">
+    <button type="submit" class="btn">Agregar acta</button>
+  </form>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="../js/navbar.js"></script>
+<script src="../js/agregar_actas.js"></script>
+</body></html>

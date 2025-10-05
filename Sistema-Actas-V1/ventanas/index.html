@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Login - Sistema de Actas</title>
+<link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+<div class="container">
+  <div class="card" style="max-width:420px;margin:40px auto">
+    <img src="../img/escudo-eest5.png" alt="Escudo" style="height:64px;display:block;margin:0 auto 8px">
+    <h2 style="text-align:center">Inicio de sesión</h2>
+    <form id="loginForm" autocomplete="off">
+      <label>Usuario</label>
+      <input type="text" name="usuario" required style="width:100%;padding:10px;border-radius:8px;margin-bottom:8px">
+      <label>Contraseña</label>
+      <input type="password" name="password" required style="width:100%;padding:10px;border-radius:8px;margin-bottom:12px">
+      <button type="submit" class="btn">Iniciar sesión</button>
+    </form>
+    <p id="mensaje" style="color:red;margin-top:10px"></p>
+    <p style="text-align:center;margin-top:10px"><a href="register.html" class="link">Registrarse</a></p>
+  </div>
+</div>
+<script src="../js/login.js"></script>
+</body>
+</html>

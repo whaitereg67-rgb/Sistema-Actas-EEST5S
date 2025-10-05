@@ -1,0 +1,29 @@
+
+/* styles.css - unified styles */
+:root{--azul:#004aad;--azul-claro:#007bff;--bg:#f5f7fb;}
+*{box-sizing:border-box}
+body{font-family:Inter,Arial,Helvetica,sans-serif;margin:0;background:var(--bg);color:#222;}
+.container{max-width:1100px;margin:20px auto;padding:20px;}
+.card{background:#fff;border-radius:12px;padding:20px;box-shadow:0 6px 20px rgba(0,0,0,0.08);}
+.logo-navbar{height:44px;margin-right:12px;vertical-align:middle}
+.navbar{background:var(--azul);color:#fff;display:flex;justify-content:space-between;align-items:center;padding:12px 20px;position:sticky;top:0;z-index:1000;box-shadow:0 3px 8px rgba(0,0,0,0.2);flex-wrap:wrap}
+.school-info{font-weight:600;display:flex;align-items:center;gap:10px}
+.user-section{display:flex;align-items:center;gap:12px}
+.user-info{font-style:italic}
+#logoutBtn{background:rgba(255,255,255,0.12);border:none;color:#fff;padding:8px 12px;border-radius:6px;cursor:pointer}
+#logoutBtn:hover{background:rgba(255,255,255,0.24)}
+h2{margin:8px 0 16px 0;color:#233}
+.btn{display:inline-block;padding:10px 14px;border-radius:8px;background:var(--azul-claro);color:#fff;text-decoration:none;border:none;cursor:pointer}
+.btn.secondary{background:#6c757d}
+.input-inline{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.input-inline input, .input-inline select{padding:10px;border-radius:8px;border:1px solid #ccc}
+.table{width:100%;border-collapse:collapse;margin-top:12px}
+.table th, .table td{border:1px solid #e6e9ef;padding:10px;text-align:left}
+.table th{background:var(--azul-claro);color:#fff}
+.table tr:nth-child(even){background:#fafbfd}
+.paginacion{display:flex;gap:8px;align-items:center;justify-content:center;margin-top:12px}
+@media(max-width:700px){
+  .school-info{font-size:13px}
+  .navbar{padding:10px}
+  .logo-navbar{height:36px}
+}
